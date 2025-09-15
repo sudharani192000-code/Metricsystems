@@ -1,0 +1,40 @@
+/* Custom styles: keep simple and professor-friendly */
+
+/* Home hero - now a solid background instead of image */
+.home-hero {
+    background-color: #0d6efd; /* Bootstrap primary blue */
+    min-height: 200px;
+}
+
+/* Ensure the CTA Fahrenheit button contrasts with background */
+.btn-fahrenheit {
+    background-color: #198754;
+    border-color: #198754;
+    color: #fff;
+}
+
+.btn-fahrenheit:hover {
+    background-color: #146c43;
+    border-color: #146c43;
+}
+
+/* Keep form inputs readable */
+.form-label {
+    font-weight: 600;
+}
+
+/* Validation text */
+.text-danger {
+    font-size: 0.9rem;
+}
+
+/* Small structural helpers */
+.container {
+    max-width: 960px;
+}
+/* Validation summary - simple text style, no red box */
+.validation-summary {
+    color: #b71c1c;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
